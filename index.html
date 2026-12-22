@@ -1,317 +1,49 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ليلة أحمد ومريم</title>
-<meta name="claude:search" content="دعوة فرح إلكترونية بطابع ليلي: باب مشربية وفوانيس يتفتح بصوت، ثم صورة العروسين وعداد تنازلي وتقويم ومكان وبرنامج الليلة وتأكيد حضور على واتساب.">
-<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fff7f4"><meta name="description" content="دعوة زفاف أحمد ومريم — ليلة من الحب والفرحة">
+<title>ليلة أحمد ومريم ♥ دعوة زفاف</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--night:#f3effb;--blue:#ded3f4;--brass:#3b2f7a;--ivory:#1f1b3d;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--night);color:var(--ivory);font:17px/1.8 Tajawal,sans-serif;text-align:center}
-h1,h2{font-family:'Aref Ruqaa',serif;color:var(--brass);line-height:1.6}
-h1{font-size:clamp(2.6rem,13vw,4.6rem)}
-h2{font-size:2rem;margin-bottom:14px}
-section{max-width:480px;margin:auto;padding:52px 22px}
-#cover{position:fixed;inset:0;z-index:5;background:radial-gradient(circle at 50% 45%,#fff,var(--night) 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;transition:opacity .7s 1.7s;overflow:hidden}
-.frame{position:relative;width:min(78vw,320px,34vh + 60px);aspect-ratio:3/5;border:12px solid var(--brass);border-bottom-width:6px;border-radius:999px 999px 0 0;perspective:1100px;transition:transform 2.2s ease-in;background:radial-gradient(#ffe7a8,#d98d32)}
-.leaf{position:absolute;top:0;bottom:0;width:50%;background:repeating-linear-gradient(45deg,transparent 0 17px,#3b2f7a44 17px 19px),repeating-linear-gradient(-45deg,transparent 0 17px,#3b2f7a44 17px 19px),var(--blue);border:5px solid #b7a5e3;transition:transform 1.8s cubic-bezier(.6,0,.2,1)}
-.a{left:0;transform-origin:left;border-radius:999px 0 0 0/300px 0 0 0}
-.b{right:0;transform-origin:right;border-radius:0 999px 0 0/0 300px 0 0}
-.leaf::after{content:"";position:absolute;top:55%;width:30px;height:30px;border-radius:50%;border:5px solid var(--brass)}
-.a::after{right:10px}.b::after{left:10px}
-.open .a{transform:rotateY(-108deg)}.open .b{transform:rotateY(108deg)}
-.open .frame{transform:scale(2.6)}
-#cover.open{opacity:0;pointer-events:none}
-.lamp{position:absolute;top:0;width:34px;padding-top:var(--h);transform-origin:top;animation:sway 3.5s ease-in-out infinite alternate}
-.lamp::before{content:"";position:absolute;left:16px;top:0;width:2px;height:var(--h);background:var(--brass)}
-.lamp::after{content:"";display:block;height:52px;background:radial-gradient(#fff2bd,#e8952f);border:3px solid var(--brass);clip-path:polygon(50% 0,100% 28%,80% 100%,20% 100%,0 28%)}
-@keyframes sway{from{rotate:-5deg}to{rotate:5deg}}
-button,.btn{font:700 1rem Tajawal;border:0;border-radius:12px;background:var(--brass);color:var(--night);padding:12px 24px;cursor:pointer;text-decoration:none;display:inline-block}
-.photo{height:min(70vh,520px);border-radius:240px 240px 16px 16px;border:2px solid var(--brass);background:linear-gradient(#ded3f4,#fff) center/cover;display:flex;align-items:flex-end;justify-content:center;padding:20px}
-.count{display:flex;justify-content:center;gap:10px}
-.count div{flex:1;background:var(--blue);border-radius:12px;padding:10px 0}
-.count b{display:block;font-size:1.9rem;color:var(--brass)}
-.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:12px 0 20px}
-.cal span{padding:6px 0;border-radius:50%}.cal .day{background:var(--brass);color:var(--night);font-weight:700}
-li{list-style:none;display:flex;justify-content:space-between;border-bottom:1px dashed #3b2f7a55;padding:14px 4px}
-input,textarea,select{width:100%;font:1rem Tajawal;padding:12px;margin-bottom:10px;border-radius:12px;border:1px solid var(--brass);background:var(--blue);color:var(--ivory)}
-::placeholder{color:#1f1b3daa}
-.fx{position:fixed;top:-40px;z-index:6;pointer-events:none;animation:fall linear infinite}
-@keyframes fall{to{transform:translateY(112vh) rotate(360deg)}}
-h2::before,h2::after{content:"❀";color:#c2558a;margin:0 10px;font-size:1.2rem}
-@media(prefers-reduced-motion:reduce){.fx{display:none}*{animation:none!important;transition:none!important}}
-body{background:linear-gradient(#f3effb,#fdeef4 45%,#f3effb);padding-bottom:80px}
-main section{margin:18px auto;width:calc(100% - 28px);padding:34px 20px;background:#ffffffd9;border-radius:32px;box-shadow:0 18px 40px -22px #3b2f7a66}
-main section:first-child{padding:10px 10px 24px}
-.photo{position:relative;border:0;border-radius:999px 999px 28px 28px;background-color:#ded3f4;margin-bottom:16px}
-.photo::before{content:"♥";position:absolute;top:24%;left:0;right:0;font-size:8rem;color:#fff;animation:beat 1.6s ease-in-out infinite}
-@keyframes beat{50%{scale:1.12}}
-.photo h1{position:relative;line-height:1.4}
-.count{margin-top:16px;direction:rtl}
-.count div{background:#3b2f7a;color:#fff;border-radius:999px;padding:14px 0 10px}
-.count b{color:#fff}
-.cal{background:#f3effb;border-radius:20px;padding:12px}
-.cal .day{background:#d9486e;color:#fff;animation:beat 1.6s infinite}
-button,.btn{border-radius:999px;padding:14px 30px;box-shadow:0 10px 22px -10px #3b2f7a;transition:transform .15s}
-button:active,.btn:active{transform:scale(.96)}
-:focus-visible{outline:3px solid #d9486e;outline-offset:3px}
-ul li{border:0;background:#f3effb;border-radius:18px;margin-bottom:10px;padding:14px 18px}
-input,textarea,select{background:#fff;border:2px solid #ded3f4;border-radius:18px}
-#send{width:100%}
-#openBtn{font-size:1.2rem;padding:16px 48px;animation:beat 1.8s infinite}
-.frame{box-shadow:0 30px 60px -20px #3b2f7a88,0 0 0 6px #fff,0 0 0 9px #b7a5e3}
-.leaf{background-color:#c9b8ee}
-.tabs{position:fixed;z-index:4;left:14px;right:14px;bottom:calc(12px + env(safe-area-inset-bottom,0px));max-width:420px;margin:auto;display:flex;justify-content:space-around;background:#3b2f7a;border-radius:999px;padding:12px}
-.tabs a{color:#fff;text-decoration:none;font-weight:700}
-main section{scroll-margin-top:12px}
-
-/* PREMIUM VISUAL UPGRADE */
-:root{
- --night:#101713;--blue:#1c2921;--brass:#c8a96e;--ivory:#f5efe3;
-}
-html{scroll-behavior:smooth;scroll-padding-top:24px}
-body{
- background:
- radial-gradient(ellipse at 50% -10%,#354638 0%,transparent 48%),
- linear-gradient(180deg,#101713 0%,#17221b 48%,#101713 100%);
- color:#eee6d8;letter-spacing:.1px;padding-bottom:110px
-}
-h1,h2{color:#d8bd88;text-shadow:0 4px 24px #0008}
-h1{font-size:clamp(2.8rem,12vw,4.8rem)}
-h2{font-size:clamp(1.7rem,7vw,2.25rem);margin-bottom:20px}
-h2::before,h2::after{content:"✦";color:#b99a60;font-size:.75em}
-main{padding:20px 0 30px}
-main section{
- position:relative;isolation:isolate;overflow:hidden;
- width:calc(100% - 30px);max-width:500px;margin:22px auto;
- padding:38px 24px;background:linear-gradient(145deg,#26352bdc,#17221beF);
- border:1px solid #c8a96e55;border-radius:26px;
- box-shadow:0 22px 55px #0005,inset 0 1px #ffffff12;
- backdrop-filter:blur(14px)
-}
-main section:before{
- content:"";position:absolute;inset:8px;border:1px solid #c8a96e24;
- border-radius:19px;pointer-events:none;z-index:-1
-}
-main section:first-child{padding:18px 16px 28px}
-main section:nth-child(2){padding-top:42px;padding-bottom:42px}
-.photo{
- height:min(66vh,510px);margin:0 auto 22px;max-width:390px;
- border:1px solid #d4b77d;border-radius:220px 220px 22px 22px;
- background:
- radial-gradient(ellipse at 50% 25%,#7b8064 0%,#344536 42%,#17221b 78%);
- box-shadow:0 20px 45px #0006,inset 0 0 50px #d7bb7b18;
- overflow:hidden
-}
-.photo:after{content:"";position:absolute;inset:12px;border:1px solid #d4b77d88;border-radius:210px 210px 16px 16px;pointer-events:none}
-.photo::before{content:"";top:25%;font-size:6rem;color:#d8bd8833}
-.photo h1{padding:0 12px 22px;color:#f7ecd7;text-shadow:0 4px 24px #000}
-#dateText{color:#e3d4b6;font-size:1.05rem}
-.count{gap:8px;margin:22px 2px 0}
-.count div{
- background:linear-gradient(155deg,#cbb17c,#947747);color:#151b15;
- border:1px solid #ead6a8;border-radius:16px;padding:12px 3px;
- box-shadow:0 9px 20px #0003
-}
-.count b{color:#172019;font-size:clamp(1.45rem,6vw,2rem)}
-p{color:#e1d8c8}
-.cal{background:#111a15;border:1px solid #c8a96e44;border-radius:18px;padding:12px;color:#e9dfcc}
-.cal b{color:#cdb27d;padding:6px 0}
-.cal span{padding:7px 0}
-.cal .day{background:#c8a96e;color:#172019;box-shadow:0 4px 12px #c8a96e55}
-button,.btn{
- background:linear-gradient(135deg,#e0c58e,#ad8c52);color:#172019;
- border:1px solid #f0d9a7;border-radius:999px;padding:14px 27px;
- font-weight:700;box-shadow:0 10px 28px #0005, inset 0 1px #fff8;
- transition:transform .25s,filter .25s
-}
-button:hover,.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
-#openBtn{font-size:1.15rem;padding:16px 44px;animation:none}
-#cover{
- background:radial-gradient(ellipse at 50% 42%,#344638 0%,#18251c 42%,#0b100d 100%);
- color:#e9dfcc;gap:24px
-}
-#cover>p{font-size:1.1rem;letter-spacing:2px;color:#d9c394}
-.frame{
- border:10px solid #c8a96e;border-bottom-width:5px;
- background:radial-gradient(#f5dfac,#a67e43);
- box-shadow:0 30px 80px #0009,0 0 0 5px #c8a96e25
-}
-.leaf{background-color:#24382b;border-color:#c8a96e}
-.leaf:after{border-color:#d7bc82}
-.lamp:after{background:radial-gradient(#fff0c2,#c08d3f);border-color:#c8a96e;box-shadow:0 0 28px #d9b66c88}
-.tabs{
- background:#101812ed;border:1px solid #c8a96e88;border-radius:20px;
- padding:12px 8px;box-shadow:0 12px 35px #0008;backdrop-filter:blur(18px)
-}
-.tabs a{flex:1;font-size:.9rem;color:#e8d6ae;transition:color .2s}
-.tabs a:hover{color:#fff}
-ul li{
- background:linear-gradient(110deg,#29392e,#1b281f);
- border:1px solid #c8a96e30;border-radius:15px;margin:10px 0;
- padding:15px 16px;color:#f1e8d7;align-items:center
-}
-ul li span{color:#d6bd8b;font-weight:700}
-input,textarea,select{
- background:#111b15;color:#f3ead9;border:1px solid #c8a96e77;
- border-radius:14px;padding:14px;margin-bottom:12px
-}
-input::placeholder,textarea::placeholder{color:#a99d86}
-select option{background:#17221b;color:#f3ead9}
-#send{width:100%;margin-top:5px}
-.fx{opacity:.38}
-main section:last-child h1{font-size:2.4rem;margin-bottom:12px}
-@media(min-width:700px){
- main{padding-top:28px}
- main section{padding:46px 32px;margin:28px auto}
- .tabs{max-width:480px}
-}
-@media(prefers-reduced-motion:reduce){
- html{scroll-behavior:auto}
-}
-
-
-/* ROMANTIC FLORAL SIGNATURE — joyful luxury edition */
-:root{
- --ink:#593b45;--rose:#b85f78;--rose-deep:#8f435c;--blush:#f8e8e8;
- --cream:#fffaf3;--gold:#c6a36a;--sage:#82917a;
-}
-body{
- color:var(--ink);padding-bottom:115px;
- background:
- radial-gradient(ellipse at 8% 8%,#f4d9df99 0,transparent 28%),
- radial-gradient(ellipse at 94% 32%,#e9d9c899 0,transparent 30%),
- linear-gradient(180deg,#fffaf4 0%,#f9e9e9 48%,#fff8ef 100%);
-}
-h1,h2{color:var(--rose-deep);text-shadow:0 3px 18px #b85f7815}
-p{color:#765660}
-main{padding:18px 0 35px}
-main section{
- width:calc(100% - 26px);max-width:510px;margin:22px auto;padding:38px 23px;
- color:var(--ink);border:1px solid #d8b77d99;border-radius:30px 30px 25px 25px;
- background:linear-gradient(145deg,#fffdf9f2,#fff3f1f2);
- box-shadow:0 18px 45px #89556316, inset 0 1px #fff;
- backdrop-filter:blur(12px)
-}
-main section:before{inset:9px;border:1px solid #d8b77d55;border-radius:23px 23px 19px 19px}
-main section:after{
- content:"❀";position:absolute;z-index:-1;bottom:-22px;left:13px;font-size:5.8rem;
- color:#d9a5ae22;transform:rotate(-18deg);pointer-events:none
-}
-main section:nth-child(2){background:linear-gradient(135deg,#fff8f0,#f8e5e8)}
-main section:nth-child(2) p{font-family:'Aref Ruqaa',serif;font-size:1.35rem;line-height:2;color:#875463}
-h2{position:relative;margin-bottom:19px}
-h2:before,h2:after{content:"❀";color:#c77b8b;font-size:1.05em;margin:0 9px;text-shadow:0 4px 12px #c77b8b35}
-.photo{
- height:min(66vh,530px);max-width:390px;margin:0 auto 22px;position:relative;
- border:7px solid #fffaf3;border-radius:230px 230px 24px 24px;
- outline:1px solid var(--gold);
- background:radial-gradient(ellipse at 50% 30%,#f5d8d8,#e8c6c3 48%,#bd8b87 100%);
- box-shadow:0 18px 45px #9b5c6a2b,0 0 0 5px #fff8,inset 0 0 40px #fff8;
-}
-.photo:before{
- content:"♡";top:18%;font-size:7rem;color:#fff9;
- text-shadow:0 5px 25px #9c536355;animation:heartPulse 2.2s ease-in-out infinite
-}
-.photo:after{inset:11px;border:1px solid #fff9;border-radius:215px 215px 16px 16px}
-.photo h1{color:#fffaf4;font-size:clamp(2.8rem,12vw,4.6rem);text-shadow:0 4px 22px #663b45a8;padding-bottom:27px}
-@keyframes heartPulse{50%{transform:scale(1.12);opacity:.72}}
-#dateText{color:#986879;font-weight:700}
-.count{gap:8px;margin-top:22px}
-.count div{background:linear-gradient(145deg,#c77b8b,#a9536c);border:1px solid #e7bdad;color:#fff;border-radius:18px;padding:12px 3px;box-shadow:0 9px 20px #9b536a25}
-.count b{color:#fff;font-size:clamp(1.4rem,6vw,2rem)}
-.cal{background:#fff8f1;border:1px solid #e5c9b0;border-radius:22px;padding:14px;color:#765660}
-.cal b{color:#b56a7d}.cal span{padding:8px 0}.cal .day{background:linear-gradient(145deg,#c77b8b,#a9536c);color:#fff;box-shadow:0 5px 13px #a9536c44}
-button,.btn{
- background:linear-gradient(135deg,#d99aa3,#b85f78 65%,#98475f);color:#fffaf4;
- border:1px solid #e7c6a0;border-radius:999px;padding:14px 27px;
- box-shadow:0 10px 25px #a9536c30,inset 0 1px #ffffff70;text-shadow:0 1px 2px #743c4c44
-}
-button:hover,.btn:hover{filter:brightness(1.06);transform:translateY(-3px)}
-#cover{
- background:radial-gradient(ellipse at 50% 38%,#fffaf5 0%,#f7e2e5 54%,#eacbd0 100%);
- color:#744b58;gap:23px
-}
-#cover:before,#cover:after{content:"❀";position:absolute;color:#bd758755;font-size:9rem;pointer-events:none}
-#cover:before{top:4%;right:-18px;transform:rotate(22deg)}
-#cover:after{bottom:5%;left:-18px;transform:rotate(-24deg)}
-#cover>p{color:#9c5b70;font-family:'Aref Ruqaa',serif;font-size:1.55rem;letter-spacing:0}
-.frame{border:9px solid #c7a36b;background:radial-gradient(#fff5df,#d7a4a3);box-shadow:0 25px 70px #9b536a33,0 0 0 6px #fff9,0 0 0 9px #d8b77d66}
-.leaf{background-color:#f4dfe0;border-color:#c7a36b}
-.leaf:after{border-color:#b66b7d;background:#fff2}
-.lamp:after{background:radial-gradient(#fff8d7,#d6a45d);border-color:#c7a36b;box-shadow:0 0 30px #d6a45d88}
-.tabs{background:#fffaf2ed;border:1px solid #d8b77d;border-radius:22px;box-shadow:0 12px 35px #89556320;backdrop-filter:blur(18px)}
-.tabs a{color:#96576b}.tabs a:hover{color:#bd6c82}
-ul li{background:linear-gradient(110deg,#fff8f2,#f8e8e8);border:1px solid #e7cfc0;border-radius:17px;color:#704e58;box-shadow:0 5px 14px #8955630c}
-ul li span{color:#ae6378}
-input,textarea,select{background:#fffdf9;color:#694a54;border:1px solid #dfbdad;border-radius:16px}
-input::placeholder,textarea::placeholder{color:#b28c91}
-select option{background:#fffaf4;color:#694a54}
-#send{width:100%;margin-top:5px}
-.fx{opacity:.78;text-shadow:0 3px 12px #bd758755}
-.tabs a{font-size:.9rem}
-@media(min-width:700px){main section{padding:46px 32px}}
-@media(prefers-reduced-motion:reduce){.fx{display:none}}
-
-</style>
-</head>
+:root{--rose:#b85f78;--rose2:#e7aeb8;--gold:#bd9860;--ink:#60434b;--cream:#fff9f4;--line:#ead3ca;--green:#718675}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:radial-gradient(ellipse at 50% 0,#fff 0,#fff5f1 48%,#f8e9e8 100%);color:var(--ink);font-family:Cairo,sans-serif;line-height:1.8;overflow-x:hidden}button,input,textarea{font:inherit}button,a{-webkit-tap-highlight-color:transparent}a{color:inherit}.serif,h1,h2,.couple-names{font-family:Amiri,serif}h1,h2,p{margin-top:0}h2{font-size:clamp(2rem,7vw,2.8rem);font-weight:700;color:var(--rose);line-height:1.5;margin-bottom:12px} .eyebrow{font-size:.78rem;letter-spacing:2px;color:var(--gold);font-weight:700}.section{position:relative;max-width:560px;margin:22px auto;padding:44px 24px;text-align:center;background:#ffffffc9;border:1px solid #e8d0c7;border-radius:30px;box-shadow:0 20px 55px #9b65701a;overflow:hidden}.section:before{content:"";position:absolute;inset:9px;border:1px solid #d7b98a55;border-radius:23px;pointer-events:none}.ornament{color:#cf8b9b;font-size:1.7rem;letter-spacing:12px}.gold-btn,.outline-btn{border:0;border-radius:999px;padding:13px 25px;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:800;cursor:pointer;transition:.25s}.gold-btn{background:linear-gradient(135deg,#d9b77d,#b88b53);color:white;box-shadow:0 10px 25px #b88b5340}.outline-btn{background:#fff8f5;color:var(--rose);border:1px solid var(--rose2)}.gold-btn:active,.outline-btn:active{transform:scale(.97)}.hidden{display:none!important}
+/* floral details */
+.flower{position:absolute;color:#d995a5;opacity:.55;font-size:clamp(2rem,8vw,4rem);pointer-events:none;filter:drop-shadow(0 5px 8px #d995a533)}.f1{top:12px;right:13px}.f2{bottom:15px;left:14px}.f3{top:15px;left:15px;font-size:2rem}.petal{position:fixed;top:-35px;z-index:20;pointer-events:none;animation:fall linear infinite;opacity:.65}@keyframes fall{to{transform:translate3d(30px,110vh,0) rotate(440deg)}}@keyframes heartbeat{0%,100%{transform:scale(1)}15%{transform:scale(1.12)}30%{transform:scale(1)}}@keyframes shimmer{0%,100%{opacity:.5}50%{opacity:1}}
+/* opening */
+#doorScreen{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;background:radial-gradient(ellipse at 50% 38%,#fff 0,#fff1f1 55%,#f0dce0 100%);transition:opacity .9s,visibility .9s;overflow:hidden}#doorScreen.closed{opacity:0;visibility:hidden;pointer-events:none}.door-mark{font-family:Amiri,serif;font-size:2rem;color:var(--rose);letter-spacing:5px}.door-title{font-size:clamp(2.5rem,12vw,4.3rem);color:var(--rose);line-height:1.35;margin:10px 0}.door-title em{color:var(--gold);font-style:normal}.door-stage{width:min(70vw,280px);height:min(44vh,360px);min-height:230px;position:relative;margin:22px auto 12px;perspective:1000px}.door-glow{position:absolute;inset:15% 0 0;background:radial-gradient(ellipse,#f4c8b9 0,transparent 68%);filter:blur(12px)}.door-frame{position:absolute;inset:0;border:9px solid var(--gold);border-bottom:4px solid var(--gold);border-radius:150px 150px 5px 5px;background:linear-gradient(#f8d9cf,#fff1e9);box-shadow:0 18px 50px #a9686830,0 0 0 5px #fff8}.door{position:absolute;top:0;bottom:0;width:50%;background:repeating-linear-gradient(45deg,#f5d7d2 0 12px,#eac2bf 13px 14px);border:2px solid #c79d7b;transition:transform 1.8s cubic-bezier(.65,.05,.2,1)}.door:after{content:'✿';position:absolute;top:45%;color:var(--gold);font-size:2rem}.door-left{left:0;transform-origin:left}.door-right{right:0;transform-origin:right}.door-left:after{right:10px}.door-right:after{left:10px}.door-stage.open .door-left{transform:rotateY(-112deg)}.door-stage.open .door-right{transform:rotateY(112deg)}.door-heart{position:absolute;inset:42% 0 auto;color:white;font-size:2.5rem;text-shadow:0 3px 18px #b85f78;animation:heartbeat 1.7s infinite}.door-hint{color:#99727a}.door-open{font-size:1.05rem;min-width:190px}
+/* hero */
+main{padding:12px 14px 110px}.hero{padding-top:42px}.hero-stars{color:var(--gold);letter-spacing:12px}.hero-photo{height:360px;max-height:52vh;max-width:390px;margin:18px auto 22px;position:relative;border-radius:220px 220px 26px 26px;border:5px solid #fff;outline:1px solid var(--gold);background:radial-gradient(ellipse at 50% 28%,#f7d8d1,#e8bfc1 48%,#d6a7a9 100%);box-shadow:0 18px 40px #9b65702b;overflow:hidden;display:grid;place-items:center}.hero-photo:before,.hero-photo:after{content:'❀';position:absolute;color:#fff9;font-size:5rem}.hero-photo:before{top:16px;right:20px}.hero-photo:after{bottom:35px;left:18px}.couple-art{position:relative;width:200px;height:235px;margin-top:40px}.person{position:absolute;bottom:0;width:90px;height:165px;border-radius:48% 48% 10% 10%;background:linear-gradient(90deg,#72505a,#a7777c);box-shadow:0 10px 22px #754b5425}.person:before{content:'';position:absolute;width:62px;height:68px;border-radius:50%;background:#e7b9a5;top:-46px;left:14px}.person.groom{right:10px;transform:rotate(-5deg)}.person.groom:before{background:#6a4c49;border-radius:48% 48% 35% 35%;box-shadow:inset 0 12px #513b3b}.person.bride{left:12px;height:178px;background:linear-gradient(90deg,#fff,#f5e9e4 60%,#dfc7c2);border-radius:50% 50% 12% 12%;z-index:2}.person.bride:before{background:#e8bba7;box-shadow:0 -15px 0 8px #5a3e40}.veil{position:absolute;top:-38px;left:-8px;width:105px;height:215px;border:2px solid #fff9;border-radius:50% 50% 30% 30%;z-index:-1}.photo-caption{position:absolute;bottom:15px;left:0;right:0;color:#fff;font-family:Amiri,serif;font-size:1.15rem;text-shadow:0 2px 8px #7a4855}.couple-names{font-size:clamp(2.5rem,10vw,3.5rem);color:var(--rose);margin:0}.couple-names b{color:#d98b9b;font-size:.8em}.date-line{color:#98727a;font-weight:700}.countdown{display:flex;gap:8px;justify-content:center;direction:rtl;margin:22px 0 10px}.countdown div{flex:1;max-width:100px;background:linear-gradient(150deg,#fff,#f8e6e3);border:1px solid #e8c9c2;border-radius:17px;padding:10px 3px;box-shadow:0 7px 18px #9b657012}.countdown strong{display:block;color:var(--rose);font-size:1.65rem}.countdown span{font-size:.75rem;color:#9b7b7c}.countdown i{align-self:center;color:var(--gold)}.countdown-caption{color:#aa8386;font-size:.9rem}.scroll-cue{color:var(--gold);text-decoration:none;font-size:.9rem}
+.story p{font-size:1.1rem}.heart-divider{color:#d68d9d;font-size:1.4rem;margin:16px}.story-names{font-family:Amiri,serif;font-size:1.8rem;color:var(--rose)}.calendar-card{max-width:330px;margin:18px auto 0;padding:22px;background:linear-gradient(145deg,#fffaf7,#f7e8e4);border:1px solid var(--line);border-radius:24px;box-shadow:inset 0 0 0 5px #fff}.calendar-top{color:var(--gold);font-weight:700}.calendar-day{font-family:Amiri,serif;font-size:5rem;line-height:1.2;color:var(--rose)}.calendar-month{font-size:1.2rem;font-weight:800}.calendar-time{color:#9c7b7d;margin:8px 0 16px}.venue-icon{font-size:2.8rem;color:var(--gold)}.venue-name{font-family:Amiri,serif;font-size:2rem;color:var(--rose);margin:4px}.venue-date{color:#987b7c}.detail-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:22px}.detail-grid div{padding:16px 8px;background:#fff7f4;border:1px solid #efd9d2;border-radius:18px}.detail-grid span{display:block;color:var(--rose);font-size:1.5rem}.detail-grid b{display:block}.detail-grid small{font-size:.75rem;color:#987b7c}.rsvp-form{text-align:right;margin-top:22px}.rsvp-form label,.rsvp-form legend{font-weight:700;font-size:.9rem}.rsvp-form input,.rsvp-form textarea,.rsvp-form select{width:100%;margin:7px 0 15px;padding:13px 15px;border:1px solid #e6c9c2;border-radius:14px;background:#fffdfa;color:var(--ink);outline:none}.rsvp-form input:focus,.rsvp-form textarea:focus{border-color:var(--rose);box-shadow:0 0 0 3px #b85f7815}.rsvp-form fieldset{border:0;padding:0;margin:5px 0 15px}.radio-option{display:flex;align-items:center;gap:8px;margin:8px 0}.radio-option input{width:auto;margin:0;accent-color:var(--rose)}.guest-count{display:flex;align-items:center;justify-content:space-between}.stepper{display:flex;align-items:center;gap:16px}.stepper button{border:1px solid var(--line);background:#fff;color:var(--rose);border-radius:50%;width:35px;height:35px}.privacy-note{font-size:.75rem;color:#a78d8d;text-align:center;margin-top:12px}.success-message{padding:25px;color:var(--rose)}.success-message div{font-size:3rem;animation:heartbeat 1.5s infinite}.footer h2{font-size:2.4rem}.footer .copyright{font-size:.8rem;color:#b58d8d;margin:22px 0 0}.tabs{position:fixed;z-index:30;bottom:calc(12px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(92%,430px);display:flex;justify-content:space-around;padding:11px 8px;background:#fffaf4ed;border:1px solid #dfc39b;border-radius:999px;box-shadow:0 8px 30px #6c414326;backdrop-filter:blur(15px)}.tabs a{text-decoration:none;color:#956b72;font-size:.83rem;font-weight:800}.tabs a:hover{color:var(--rose)}
+/* no-key music player */
+.music-fab{position:fixed;z-index:42;left:16px;bottom:calc(82px + env(safe-area-inset-bottom));width:54px;height:54px;border:1px solid #f1d8b4;border-radius:50%;background:linear-gradient(145deg,#dcb77e,#b98655);color:white;font-size:1.5rem;box-shadow:0 9px 25px #9b657044;cursor:pointer}.music-fab.playing{animation:heartbeat 2s infinite}.music-panel{position:fixed;z-index:41;left:12px;right:12px;bottom:calc(145px + env(safe-area-inset-bottom));max-width:460px;margin:auto;padding:18px;background:#fffaf7;border:1px solid #e5c9be;border-radius:24px;box-shadow:0 20px 70px #5f35454a;transform:translateY(18px) scale(.97);opacity:0;visibility:hidden;transition:.3s}.music-panel.show{transform:none;opacity:1;visibility:visible}.music-head{display:flex;align-items:center;justify-content:space-between}.music-head h3{margin:0;color:var(--rose);font-family:Amiri,serif;font-size:1.5rem}.music-close{border:0;background:#f7e9e5;color:var(--rose);width:34px;height:34px;border-radius:50%}.music-search{display:flex;gap:8px;margin-top:12px}.music-search input{min-width:0;flex:1;padding:11px 13px;border:1px solid #e6c9c2;border-radius:13px;background:white;color:var(--ink)}.music-search button{border:0;border-radius:13px;padding:0 15px;background:var(--rose);color:white;font-weight:700}.music-hint,.music-status{font-size:.8rem;color:#98777c;margin:10px 0}.music-url{display:flex;gap:8px}.music-url input{min-width:0;flex:1;padding:10px;border:1px solid #e6c9c2;border-radius:12px}.music-url button{border:0;border-radius:12px;padding:0 13px;background:#c29b69;color:white;font-weight:700}.music-player iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:14px;background:#f3e5e2;margin-top:10px}.music-links{display:flex;gap:8px;flex-wrap:wrap}.music-links a{font-size:.78rem;color:var(--rose);text-decoration:none;border:1px solid #edcfca;border-radius:999px;padding:6px 10px}.music-status{min-height:22px}.music-note{font-size:.7rem;color:#aa8b8c;margin:8px 0 0}@media(max-width:390px){.section{padding:38px 18px}.hero-photo{height:320px}.detail-grid{gap:6px}.detail-grid small{font-size:.68rem}.countdown{gap:4px}.countdown strong{font-size:1.4rem}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style></head>
 <body>
-<div id="cover">
-  <i class="lamp" style="--h:60px;right:8%"></i><i class="lamp" style="--h:110px;left:9%"></i>
-  <p>ليلتنا منورة بيكم</p>
-  <div class="frame"><span class="leaf a"></span><span class="leaf b"></span></div>
-  <button id="openBtn">خبّط وادخل</button>
-</div>
-<nav class="tabs"><a href="#date">الميعاد</a><a href="#place">المكان</a><a href="#rsvp">أكد حضورك</a></nav>
-<main>
-<section><div class="photo" id="photo"><h1 class="names"></h1></div><p id="dateText"></p><div class="count" id="count"></div></section>
-<section><h2>يا أهلًا بالحبايب</h2><p>الفرحة تكمل بلمتكم، ومستنيين نشوفكم حوالينا.</p></section>
-<section id="date"><h2 id="month"></h2><div class="cal" id="cal"></div><a class="btn" id="gcal" target="_blank" rel="noopener">ضيف الميعاد للتقويم</a></section>
-<section id="place"><h2>مستنيينكم في</h2><p id="venue"></p><br><a class="btn" id="map" target="_blank" rel="noopener">الطريق على الخريطة</a></section>
-<section><h2>برنامج السهرة</h2><ul id="plan"></ul></section>
-<section id="rsvp"><h2>أكد حضورك</h2>
-  <input id="guest" placeholder="اسمك" aria-label="اسمك">
-  <select id="going" aria-label="هتحضر؟"><option value="وجاي الفرح">أكيد جاي</option><option value="وللأسف مش هقدر أحضر">مش هقدر أحضر</option></select>
-  <input id="num" type="number" min="1" value="1" aria-label="عدد الحضور">
-  <textarea id="msg" rows="3" placeholder="كلمة للعروسين" aria-label="كلمة للعروسين"></textarea>
-  <button id="send">ابعت على واتساب</button>
-</section>
-<section><h1 class="names"></h1><button onclick="scrollTo(0,0);location.reload()">من الأول</button></section>
+<div id="doorScreen"><div class="door-mark">A ✿ M</div><p class="eyebrow">وَرَا الْبَاب… لَيْلَة حِلْوَة</p><h1 class="door-title">الفرحة ليها <em>باب</em></h1><p>ووجودك هو اللي يكمّلها</p><p class="eyebrow">دعوة خاصة ليك</p><div class="door-stage" id="doorStage"><div class="door-glow"></div><div class="door-frame"><div class="door door-left"></div><div class="door door-right"></div><div class="door-heart">♥</div></div></div><p class="door-hint">لمسة واحدة… وادخل على فرحتنا</p><button class="gold-btn door-open" id="openDoor">افتح الدعوة ♥</button><div class="ornament">❀　♡　❀</div></div>
+<main id="invitation">
+<section class="section hero" id="home"><span class="flower f1">❀</span><span class="flower f2">✿</span><div class="hero-stars">✦　·　✧　·　✦</div><p class="eyebrow">وَفَتَحْنَا لِلْفَرْحَة بَاب</p><div class="hero-photo"><div class="couple-art"><div class="person groom"></div><div class="person bride"><span class="veil"></span></div></div><div class="photo-caption">A day to remember</div></div><h2 class="couple-names"><span>أحمد</span> <b>♥</b> <span>مريم</span></h2><p class="date-line" id="heroDate"></p><div class="countdown"><div><strong id="days">--</strong><span>يوم</span></div><i>:</i><div><strong id="hours">--</strong><span>ساعة</span></div><i>:</i><div><strong id="minutes">--</strong><span>دقيقة</span></div><i>:</i><div><strong id="seconds">--</strong><span>ثانية</span></div></div><p class="countdown-caption">كل ثانية بتقرّبنا من ليلتنا</p><a class="scroll-cue" href="#story">والحلو لسه جاي　⌄</a></section>
+<section class="section story" id="story"><span class="flower f3">❀</span><p class="eyebrow">أحلى بداية… بالناس الحلوة</p><h2>فتحنا للفرحة باب…<br><em>وأحلى ما فيها إنكم معانا.</em></h2><div class="heart-divider">✧　♥　✧</div><p class="story-names">أحمد ♥ مريم</p><p>الفرحة تكمل بلمتكم، ومستنيين نشوفكم حوالينا.</p><div class="ornament">🌹　♡　🌹</div></section>
+<section class="section" id="date"><span class="flower f1">✿</span><p class="eyebrow">موعدنا مع الفرحة</p><h2>علّموا على اليوم ده</h2><div class="calendar-card"><div class="calendar-top">احفظوا اليوم</div><div class="calendar-day" id="dayNumber">١١</div><div class="calendar-month" id="monthYear"></div><div class="calendar-time" id="eventTime">الخميس، ٧ مساءً</div><button class="outline-btn" id="calendarButton">♡　ضيف الميعاد للتقويم</button></div></section>
+<section class="section" id="location"><span class="flower f2">❀</span><p class="eyebrow">كل الطرق بتوصل للفرحة</p><h2>هنتقابل <em>هنا</em></h2><div class="venue-icon">⌖</div><p>مكان اللمة الحلوة</p><h3 class="venue-name">قاعة الأفراح، الجيزة</h3><p>الجيزة، مصر</p><p class="venue-date" id="venueDate"></p><a class="gold-btn" id="mapLink" target="_blank" rel="noopener">تعالوا من هنا　↗</a></section>
+<section class="section"><p class="eyebrow">على مهلك… الليلة لسه طويلة</p><h2>تفاصيل ليلة حلوة</h2><div class="detail-grid"><div><span>✧</span><b>اللبس</b><small>شيك وكاجوال فورمال</small></div><div><span>♫</span><b>الاحتفال</b><small>مستنيين نحتفل معاكم</small></div><div><span>♥</span><b>أجمل هدية</b><small>وجودكم وفرحتكم</small></div></div><div class="ornament" style="margin-top:20px">🌸　🌹　🌸</div></section>
+<section class="section" id="rsvp"><span class="flower f1">❀</span><p class="eyebrow">الفرحة ما تكملش غير بيكم</p><h2>هتنوّرونا؟</h2><p>قولولنا… علشان نجهّز مكانكم في اللمة</p><form class="rsvp-form" id="rsvpForm"><label for="guestName">اسمك الحلو</label><input id="guestName" required maxlength="70" placeholder="اكتب اسمك هنا"><fieldset><legend>هتشاركونا الفرحة؟</legend><label class="radio-option"><input type="radio" name="attendance" value="جاي أفرح معاكم" checked> جاي أفرح معاكم ♥</label><label class="radio-option"><input type="radio" name="attendance" value="مش هقدر أحضر"> قلبي معاكم</label></fieldset><div class="guest-count"><b>هتيجوا كام واحد؟</b><div class="stepper"><button type="button" id="minus">−</button><output id="countOutput">١</output><button type="button" id="plus">+</button></div></div><label for="guestMessage">كلمة حلوة نفتكرها (اختياري)</label><textarea id="guestMessage" rows="3" maxlength="300" placeholder="اكتبوا للعروسين كلمة من القلب…"></textarea><button class="gold-btn" type="submit" style="width:100%">ابعت ردك بكل الحب　♥</button><p class="privacy-note">سيتم فتح واتساب لإرسال ردك.</p></form><div class="success-message hidden" id="successMessage"><div>♥</div><h3>كلمتكم فرّحتنا</h3><p>شكرًا إنكم شاركتونا فرحتنا.</p></div></section>
+<footer class="section footer"><p class="eyebrow">من الباب… لبداية عمر</p><h2>أحمد <b>♥</b> مريم</h2><button class="outline-btn" id="reopenDoor">نفتح باب الفرحة تاني؟</button><p class="copyright">صُنعت بكل حب ♥</p></footer>
 </main>
+<button class="music-fab" id="musicFab" aria-label="افتح مشغل الموسيقى">♫</button><aside class="music-panel" id="musicPanel" aria-label="مشغل الموسيقى"><div class="music-head"><h3>موسيقى ليلتنا ♡</h3><button class="music-close" id="musicClose" aria-label="إغلاق">×</button></div><p class="music-hint">ابحث عن الأغنية على YouTube، وبعد اختيارها انسخ رابطها والصقه هنا لتشغيلها داخل الدعوة.</p><div class="music-search"><input id="ytQuery" type="search" placeholder="اكتب اسم الأغنية أو الفنان"><button id="ytSearch">ابحث</button></div><div class="music-links"><a id="ytSearchLink" href="https://www.youtube.com/results?search_query=wedding+songs" target="_blank" rel="noopener">فتح نتائج YouTube ↗</a><a href="https://www.youtube.com/feed/trending" target="_blank" rel="noopener">الأغاني الرائجة ↗</a></div><div class="music-hint" style="margin-top:13px">بعد ما تختار الأغنية من YouTube، اضغط «مشاركة» ثم «نسخ الرابط» والصقه بالأسفل.</div><div class="music-url"><input id="ytUrl" type="url" placeholder="الصق رابط YouTube هنا"><button id="loadTrack">تشغيل</button></div><div id="ytPlayer" class="hidden"><iframe id="ytFrame" title="مشغل YouTube" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture;web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><p class="music-status" id="ytStatus" role="status">المشغل لا يحتاج API Key أو اشتراك.</p><p class="music-note">التشغيل يتم من خلال مشغل YouTube الرسمي المضمّن، وقد لا تسمح بعض الفيديوهات بالتشغيل خارج YouTube.</p></aside>
+<nav class="tabs"><a href="#home">البداية</a><a href="#date">الميعاد</a><a href="#location">المكان</a><a href="#rsvp">الحضور</a></nav>
 <script>
-// كل البيانات من هنا. photo: اسم صورة العروسين، مثلاً "couple.jpg"
-const data={groom:"أحمد",bride:"مريم",date:"2027-02-11T19:00:00+02:00",venue:"قاعة الأفراح، الجيزة",whatsapp:"201000000000",photo:"",
-plan:[["استقبال الضيوف","٧:٠٠"],["الزفة","٨:٠٠"],["العشا","٩:٣٠"],["التورتة","١١:٠٠"]]};
-const $=id=>document.getElementById(id),when=new Date(data.date),enc=encodeURIComponent,fmt=o=>new Intl.DateTimeFormat("ar-EG",{timeZone:"Africa/Cairo",...o}).format(when);
-document.querySelectorAll(".names").forEach(e=>e.textContent=`${data.groom} و ${data.bride}`);
-if(data.photo)$("photo").style.backgroundImage=`linear-gradient(transparent 55%,#f3effbee),url("${data.photo}")`;
-$("dateText").textContent=fmt({dateStyle:"full",timeStyle:"short"});
-$("venue").textContent=data.venue;
-$("map").href="https://www.google.com/maps/search/?api=1&query="+enc(data.venue);
-const stamp=d=>d.toISOString().replace(/[-:]|\.\d{3}/g,"");
-$("gcal").href=`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${enc("فرح "+data.groom+" و"+data.bride)}&dates=${stamp(when)}/${stamp(new Date(+when+4*36e5))}&location=${enc(data.venue)}`;
-const [y,m,d]=data.date.slice(0,10).split("-").map(Number);
-$("month").textContent=fmt({month:"long",year:"numeric"});
-const first=(new Date(y,m-1,1).getDay()+1)%7,len=new Date(y,m,0).getDate();
-$("cal").innerHTML=["س","ح","ن","ث","ر","خ","ج"].map(x=>`<b>${x}</b>`).join("")+"<span></span>".repeat(first)+Array.from({length:len},(_,i)=>`<span class="${i+1==d?"day":""}">${(i+1).toLocaleString("ar-EG")}</span>`).join("");
-$("plan").innerHTML=data.plan.map(([a,t])=>`<li><b>${a}</b><span>${t}</span></li>`).join("");
-function tick(){const s=Math.max(0,Math.floor((when-Date.now())/1000));
-$("count").innerHTML=[[s/86400,"يوم"],[s/3600%24,"ساعة"],[s/60%60,"دقيقة"],[s%60,"ثانية"]].map(([v,l])=>`<div><b>${Math.floor(v).toLocaleString("ar-EG")}</b>${l}</div>`).join("")}
-tick();setInterval(tick,1000);
-for(let i=0;i<30;i++){
- const e=document.createElement("span");e.className="fx";e.setAttribute("aria-hidden","true");
- e.textContent=["♡","♥","✿","❀","✧"][i%5];
- e.style.cssText=`left:${Math.random()*97}%;color:${["#c77b8b","#d6a45d","#d99aa3","#a97883","#e4b9b5"][i%5]};font-size:${12+Math.random()*22}px;animation-duration:${9+Math.random()*11}s;animation-delay:-${Math.random()*18}s;filter:drop-shadow(0 3px 5px #b56a7d33)`;
- document.body.append(e)
-}
-$("send").onclick=()=>open(`https://wa.me/${data.whatsapp}?text=${enc(`أنا ${$("guest").value} ${$("going").value}، العدد ${$("num").value}. ${$("msg").value}`)}`,"_blank");
-const main=document.querySelector("main");main.inert=true;document.body.style.overflow="hidden";
-$("openBtn").onclick=()=>{
-  try{const a=new AudioContext();[523,659,784,1047].forEach((f,i)=>{const o=a.createOscillator(),g=a.createGain(),t=a.currentTime+i*.18;o.frequency.value=f;g.gain.setValueAtTime(.15,t);g.gain.exponentialRampToValueAtTime(.001,t+1.2);o.connect(g).connect(a.destination);o.start(t);o.stop(t+1.3)})}catch(e){}
-  $("cover").classList.add("open");main.inert=false;document.body.style.overflow="";setTimeout(()=>$("cover").remove(),2500);
-};
-</script>
-</body>
-</html>
+const EVENT={groom:'أحمد',bride:'مريم',date:'2027-02-11T19:00:00+02:00',venue:'قاعة الأفراح، الجيزة',venueQuery:'قاعة الأفراح، الجيزة، مصر',whatsapp:'201000000000'};
+const $=id=>document.getElementById(id),when=new Date(EVENT.date),ar=n=>Math.max(0,Math.floor(n)).toLocaleString('ar-EG');
+const dateFmt=new Intl.DateTimeFormat('ar-EG',{timeZone:'Africa/Cairo',dateStyle:'full',timeStyle:'short'});$('heroDate').textContent=dateFmt.format(when);$('monthYear').textContent=new Intl.DateTimeFormat('ar-EG',{timeZone:'Africa/Cairo',month:'long',year:'numeric'}).format(when);$('dayNumber').textContent=new Intl.DateTimeFormat('ar-EG',{timeZone:'Africa/Cairo',day:'numeric'}).format(when);$('venueDate').textContent=dateFmt.format(when)+' · بتوقيت القاهرة';$('mapLink').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(EVENT.venueQuery);
+function tick(){let s=Math.max(0,Math.floor((when-Date.now())/1000));$('days').textContent=ar(s/86400);$('hours').textContent=ar(s/3600%24);$('minutes').textContent=ar(s/60%60);$('seconds').textContent=ar(s%60)}tick();setInterval(tick,1000);
+$('calendarButton').addEventListener('click',()=>{let end=new Date(+when+4*3600000),stamp=d=>d.toISOString().replace(/[-:]|\.\d{3}/g,'');let url=`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent('فرح أحمد ومريم')}&dates=${stamp(when)}/${stamp(end)}&location=${encodeURIComponent(EVENT.venueQuery)}`;window.open(url,'_blank','noopener')});
+$('openDoor').addEventListener('click',()=>{$('doorStage').classList.add('open');setTimeout(()=>$('doorScreen').classList.add('closed'),700)});$('reopenDoor').addEventListener('click',()=>{window.scrollTo({top:0,behavior:'smooth'});$('doorScreen').classList.remove('closed');$('doorStage').classList.remove('open')});
+let guests=1;$('minus').onclick=()=>{guests=Math.max(1,guests-1);$('countOutput').textContent=ar(guests)};$('plus').onclick=()=>{guests=Math.min(20,guests+1);$('countOutput').textContent=ar(guests)};
+$('rsvpForm').addEventListener('submit',e=>{e.preventDefault();let attendance=document.querySelector('input[name="attendance"]:checked').value;let msg=`دعوة أحمد ومريم ❤️%0Aالاسم: ${$('guestName').value}%0Aالرد: ${attendance}%0Aعدد الأفراد: ${guests}%0Aالرسالة: ${$('guestMessage').value}`;window.open(`https://wa.me/${EVENT.whatsapp}?text=${encodeURIComponent(decodeURIComponent(msg))}`,'_blank','noopener');$('successMessage').classList.remove('hidden')});
+// No API: search opens YouTube's own search page; the selected video is embedded by URL.
+$('ytSearch').addEventListener('click',()=>{let q=$('ytQuery').value.trim();if(!q){$('ytStatus').textContent='اكتب اسم الأغنية الأول.';return}let url='https://www.youtube.com/results?search_query='+encodeURIComponent(q);$('ytSearchLink').href=url;window.open(url,'_blank','noopener');$('ytStatus').textContent='اختار الأغنية من YouTube، وانسخ رابطها ثم الصقه هنا.'});$('ytQuery').addEventListener('keydown',e=>{if(e.key==='Enter')$('ytSearch').click()});
+function videoId(value){try{let u=new URL(value);if(u.hostname==='youtu.be')return u.pathname.slice(1);if(u.hostname.includes('youtube.com')){if(u.pathname==='/watch')return u.searchParams.get('v');let m=u.pathname.match(/\/(embed|shorts|live)\/([^/?]+)/);if(m)return m[2]}}catch(e){}return null}
+$('loadTrack').addEventListener('click',()=>{let id=videoId($('ytUrl').value.trim());if(!id){$('ytStatus').textContent='الرابط مش واضح. انسخ رابط فيديو YouTube كامل وجرب تاني.';return}$('ytFrame').src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(id)+'?autoplay=1&rel=0&playsinline=1';$('ytPlayer').classList.remove('hidden');$('ytStatus').textContent='لو الفيديو بيدعم التضمين، هيشتغل هنا داخل الدعوة ♡';$('musicFab').classList.add('playing')});
+$('musicFab').onclick=()=>$('musicPanel').classList.toggle('show');$('musicClose').onclick=()=>$('musicPanel').classList.remove('show');
+for(let i=0;i<24;i++){let p=document.createElement('span');p.className='petal';p.textContent=['♡','♥','✿','❀'][i%4];p.style.left=Math.random()*100+'%';p.style.color=['#d58a9b','#c6a16d','#e5b2b8'][i%3];p.style.fontSize=(13+Math.random()*19)+'px';p.style.animationDuration=(12+Math.random()*14)+'s';p.style.animationDelay=(-Math.random()*20)+'s';document.body.appendChild(p)}
+</script></body></html>
